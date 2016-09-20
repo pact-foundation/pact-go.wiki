@@ -1,4 +1,4 @@
-This is a crude list of the things that need to occur to swap out the Ruby implementation in favour of a completely native one:
+This is a crude list of the things that need to occur to swap out the Ruby implementation in favour of a completely [native one](https://github.com/pact-foundation/pact-go/tree/feature/native):
 
 ## v1.0.0 (MVP)
 * ~~Remove old Ruby specific matchers~~
