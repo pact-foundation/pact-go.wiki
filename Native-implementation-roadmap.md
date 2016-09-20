@@ -1,7 +1,7 @@
 This is a crude list of the things that need to occur to swap out the Ruby implementation in favour of a completely native one:
 
 ## v1.0.0 (MVP)
-* ~Remove old Ruby specific matchers~
+* -Remove old Ruby specific matchers-
 * ~Replace Ruby Mock Server with dynamic library~
 * ~Generate v2 compatible pact files, with parity of previous matching capabilities~
 * ~Remove Mock Server from daemon code~
