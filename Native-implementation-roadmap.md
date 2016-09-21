@@ -6,6 +6,7 @@ This is a crude list of the things that need to occur to swap out the Ruby imple
 * ~~Generate v2 compatible pact files, with parity of previous matching capabilities~~
 * ~~Remove Mock Server from daemon code~~
 * ~~Wire into `PactClient` and `Pact` structs~~
+* ~~Add all of the body matchers supported by the JVM~~
 * Replace Ruby Verifier with dynamic library (WIP)
 * Remove remaining Ruby stuff from daemon
 * Remove all existing Daemon and CLI code
