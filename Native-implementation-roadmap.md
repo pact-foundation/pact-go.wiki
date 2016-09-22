@@ -7,6 +7,7 @@ This is a crude list of the things that need to occur to swap out the Ruby imple
 * ~~Remove Mock Server from daemon code~~
 * ~~Wire into `PactClient` and `Pact` structs~~
 * ~~Add all of the body matchers supported by the JVM~~
+* Add request path and header matchers supported by the JVM
 * Replace Ruby Verifier with dynamic library (WIP)
 * Remove remaining Ruby stuff from daemon
 * Remove all existing Daemon and CLI code
@@ -19,7 +20,6 @@ This is a crude list of the things that need to occur to swap out the Ruby imple
 
 ## v1.1.0
 * Manage provider states through Golang Pact API hooks, instead of HTTP endpoints
-* Add all of the matchers supported by the JVM, including Paths/Headers and other body matchers
 * Add support for XML
 * Allow root level matchers as per JVM (including arrays)
 
